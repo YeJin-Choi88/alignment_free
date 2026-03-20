@@ -1,0 +1,13 @@
+2026-03-20 18:34:51 - 🚀 학습 시작! 디바이스: cuda
+2026-03-20 18:34:51 - 📁 이번 실험 결과는 './checkpoints/run_20260320_183451'에 저장됩니다.
+2026-03-20 18:34:51 - ⚙️ 하이퍼파라미터 설정: {'batch_size': 8, 'num_epochs': 50, 'learning_rate': 0.0001, 'device': 'cuda', 'save_dir': './checkpoints', 'save_freq': 10} / Loss 가중치: {'w_align': 1.0, 'w_int': 1.0, 'w_grad': 10.0}
+2026-03-20 18:34:51 - 데이터를 분할하고 로더를 준비합니다...
+2026-03-20 18:34:51 - Train 데이터 수: 10823개 / Val 데이터 수: 1202개
+2026-03-20 18:40:57 - Epoch [1/50] 완료 - Train Loss: 1.0509 | Val Loss: 1.0309
+2026-03-20 18:40:57 - 🌟 최고 성능 갱신! 모델 저장됨: ./checkpoints/run_20260320_183451/best_joint_model.pth
+2026-03-20 18:46:20 - Epoch [2/50] 완료 - Train Loss: 1.0245 | Val Loss: 1.0259
+2026-03-20 18:46:21 - 🌟 최고 성능 갱신! 모델 저장됨: ./checkpoints/run_20260320_183451/best_joint_model.pth
+2026-03-20 18:52:34 - Epoch [3/50] 완료 - Train Loss: 1.0221 | Val Loss: 1.0244
+2026-03-20 18:52:34 - 🌟 최고 성능 갱신! 모델 저장됨: ./checkpoints/run_20260320_183451/best_joint_model.pth
+2026-03-20 18:56:05 - Epoch [4/50] 완료 - Train Loss: 1.0217 | Val Loss: 1.0237
+2026-03-20 18:56:05 - 🌟 최고 성능 갱신! 모델 저장됨: ./checkpoints/run_20260320_183451/best_joint_model.pth

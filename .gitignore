@@ -1,0 +1,7 @@
+__pycache__/
+*.pth
+*.pt
+dataset/LLVIP/
+results/
+logs/
+.DS_Store

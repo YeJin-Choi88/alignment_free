@@ -1,0 +1,23 @@
+# ==========================================
+# RGB-IR Joint Alignment & Fusion Config
+# ==========================================
+
+dataset:
+  clean_root: "/media/yejin/Hello/RGBT_Dataset/LLVIP/visible/train"        # RGB 원본
+  noisy_root: "/media/yejin/Hello/RGBT_Dataset/LLVIP/infrared_homo_noisy/train" # IR 노이즈
+  img_hw: [256, 256]            
+  val_ratio: 0.1                # 전체 데이터 중 10%를 알아서 검증셋으로 분리
+  num_workers: 4                
+
+training:
+  batch_size: 8                 
+  num_epochs: 50                
+  learning_rate: 0.0001         
+  device: "cuda"                
+  save_dir: "./checkpoints"     
+  save_freq: 10                 
+
+loss_weights:
+  w_align: 1.0                  
+  w_int: 1.0                    
+  w_grad: 10.0
